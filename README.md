@@ -1,5 +1,6 @@
 ## Minkowski
 
+_This work was undertaken at Lateral GmbH, where the repository originally resided. All rights remain with Lateral GmbH._
 
 ### Overview
 **Minkowski** implements skip-gram training for learning word embeddings in hyperbolic space from continuous text.  It accompanies the paper [Skip-gram word embeddings in hyperbolic space](https://arxiv.org/abs/1809.01498).
